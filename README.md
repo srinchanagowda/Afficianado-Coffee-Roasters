@@ -1,6 +1,6 @@
 # Product Optimization & Revenue Contribution Analysis
 ### Afficionado Coffee Roasters, 2025
-
+<https://afficianado-coffee-roasters-wylrnaeb9y6cncotkwbu5z.streamlit.app/>
 An analysis of which menu items earn their place at three Afficionado Coffee Roasters stores (Astoria, Hell's Kitchen, Lower Manhattan), plus an interactive Streamlit dashboard to explore the same data.
 
 ## What this project answers
